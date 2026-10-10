@@ -32,6 +32,9 @@
   <div class="row" id="paints"></div>
   <label>Luces</label>
   <div class="row"><button id="lights">Encender luces</button><button id="rotate">Girar</button></div>
+  <label>iPhone / iPad</label>
+  <div class="row"><a id="ar" rel="ar" href="models/a3_sportback_8v.usdz"><img src="renders/front34.png" alt="Ver en AR" style="width:140px;border-radius:8px;display:block"></a></div>
+  <p style="margin-top:6px">Toca la imagen para abrir el modelo en Vista Rápida / AR (40 MB).</p>
 </div>
 <div id="status">Cargando modelo…</div>
 <script type="importmap">
@@ -47,7 +50,7 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
-const MODEL = new URLSearchParams(location.search).get('model') || 'a3_sportback_8v.glb';
+const MODEL = new URLSearchParams(location.search).get('model') || 'models/a3_sportback_8v.glb';
 const canvas = document.getElementById('c');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
